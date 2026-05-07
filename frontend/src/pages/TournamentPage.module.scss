@@ -1,0 +1,77 @@
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 24px;
+  align-items: start;
+
+  @media (max-width: 768px) { grid-template-columns: 1fr; }
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+  h1 { font-size: 1.8rem; }
+}
+
+.actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+
+.desc { color: var(--text-muted); margin-bottom: 20px; line-height: 1.7; }
+
+.countdown {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  font-size: 1.05rem;
+  strong { color: var(--primary); font-size: 1.2rem; }
+}
+
+.meta { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 20px; h3 { margin-bottom: 12px; } li { padding: 3px 0; font-size: 0.9rem; color: var(--text-muted); } }
+
+.playerList { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+
+.playerChip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 0.85rem;
+  text-decoration: none;
+  color: var(--text);
+
+  img { width: 22px; height: 22px; border-radius: 50%; object-fit: cover; }
+  &:hover { border-color: var(--primary); text-decoration: none; }
+}
+
+.gameLink {
+  display: block;
+  color: var(--primary);
+  padding: 6px 0;
+  font-size: 0.9rem;
+}
+
+.sidebar {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  h2 { font-size: 1.1rem; margin-bottom: 12px; }
+}
+
+.commentForm { display: flex; gap: 8px; margin-bottom: 16px; .input { flex: 1; } }
+
+.commentList { display: flex; flex-direction: column; gap: 12px; max-height: 500px; overflow-y: auto; }
+
+.comment {
+  strong { font-size: 0.85rem; color: var(--primary); }
+  p { font-size: 0.9rem; margin: 2px 0; }
+  span { font-size: 0.75rem; color: var(--text-muted); }
+}

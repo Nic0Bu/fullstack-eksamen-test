@@ -1,0 +1,8 @@
+.static {
+  max-width: 720px;
+
+  h1 { font-size: 2rem; margin-bottom: 20px; }
+  h2 { font-size: 1.2rem; margin: 24px 0 8px; }
+  p { color: var(--text-muted); margin-bottom: 12px; line-height: 1.7; }
+  ul, ol { padding-left: 20px; color: var(--text-muted); li { margin-bottom: 6px; line-height: 1.7; } }
+}

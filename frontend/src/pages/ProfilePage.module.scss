@@ -1,0 +1,78 @@
+.layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 28px;
+  align-items: start;
+
+  @media (max-width: 768px) { grid-template-columns: 1fr; }
+}
+
+.profileCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.avatarWrap { text-align: center; }
+
+.avatar {
+  width: 100px; height: 100px;
+  border-radius: 50%; object-fit: cover;
+  border: 3px solid var(--primary);
+}
+
+.avatarPlaceholder {
+  width: 100px; height: 100px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: white;
+  font-size: 2.5rem; font-weight: bold;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+
+.changeAvatarBtn {
+  display: block; margin: 8px auto 0;
+  background: none; border: none; cursor: pointer;
+  color: var(--primary); font-size: 0.82rem;
+  &:hover { text-decoration: underline; }
+}
+
+.username { font-size: 1.4rem; }
+.email { font-size: 0.85rem; color: var(--text-muted); }
+.bio { font-size: 0.9rem; color: var(--text-muted); line-height: 1.6; }
+
+.editForm { display: flex; flex-direction: column; gap: 12px; }
+
+.eloSection, .pointsSection, .trophies { h3 { font-size: 0.95rem; color: var(--text-muted); margin-bottom: 8px; } }
+
+.eloGrid {
+  display: flex; gap: 12px;
+  > div { text-align: center; span { display: block; font-size: 0.75rem; color: var(--text-muted); } strong { font-size: 1.1rem; color: var(--primary); } }
+}
+
+.trophy { display: flex; align-items: center; gap: 8px; font-size: 0.85rem; img { width: 32px; height: 32px; } }
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  text-align: center;
+}
+
+.statNum { font-size: 1.8rem; font-weight: 700; }
+.statLabel { font-size: 0.8rem; color: var(--text-muted); }
+
+.matchList { display: flex; flex-direction: column; gap: 8px; }
+
+.matchRow {
+  display: flex; align-items: center; gap: 12px;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 8px; padding: 10px 14px;
+  text-decoration: none; color: var(--text);
+  font-size: 0.9rem;
+  &:hover { border-color: var(--primary); text-decoration: none; }
+}

@@ -1,0 +1,68 @@
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 24px;
+  align-items: start;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.main { min-width: 0; }
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+  h1 { font-size: 1.6rem; }
+}
+
+.meta {
+  display: flex;
+  gap: 12px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.gameEndBanner {
+  background: rgba(78,255,145,0.08);
+  border: 2px solid var(--success);
+  border-radius: var(--radius);
+  padding: 20px;
+  margin-top: 20px;
+  text-align: center;
+  h2 { color: var(--success); margin-bottom: 8px; }
+}
+
+.sidebar {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  h2 { font-size: 1.1rem; margin-bottom: 12px; }
+}
+
+.commentForm {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  .input { flex: 1; }
+}
+
+.commentList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.comment {
+  strong { font-size: 0.85rem; color: var(--primary); }
+  p { font-size: 0.9rem; margin: 2px 0; }
+  span { font-size: 0.75rem; color: var(--text-muted); }
+}

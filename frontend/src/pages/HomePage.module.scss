@@ -1,0 +1,105 @@
+.page {
+  padding-top: var(--header-height);
+}
+
+.hero {
+  background: linear-gradient(135deg, #0f1117 0%, #1c2130 100%);
+  padding: 80px 20px;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+
+  h1 {
+    font-size: 2.5rem;
+    margin-bottom: 12px;
+    background: linear-gradient(135deg, #4a9eff, #4eff91);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  p { font-size: 1.1rem; color: var(--text-muted); margin-bottom: 28px; }
+}
+
+.heroBtns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+.stats {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.stat {
+  text-align: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 32px;
+}
+
+.statNum { display: block; font-size: 2rem; font-weight: 700; color: var(--primary); }
+.statLabel { color: var(--text-muted); font-size: 0.85rem; }
+
+.section {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+
+  h2 { font-size: 1.4rem; }
+  a { font-size: 0.9rem; color: var(--primary); }
+}
+
+.matchCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  display: block;
+  text-decoration: none;
+  color: var(--text);
+  transition: border-color 0.15s, transform 0.1s;
+
+  &:hover { border-color: var(--primary); transform: translateY(-2px); text-decoration: none; }
+}
+
+.matchBadge { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; font-size: 0.85rem; color: var(--text-muted); }
+.matchPlayers { display: flex; gap: 10px; flex-wrap: wrap; font-weight: 600; margin-bottom: 6px; }
+.openSlot { color: var(--text-muted); font-weight: normal; }
+.matchBuyIn { font-size: 0.8rem; color: var(--text-muted); }
+
+.tournamentList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tournamentRow {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  text-decoration: none;
+  color: var(--text);
+  transition: border-color 0.15s;
+
+  &:hover { border-color: var(--primary); text-decoration: none; }
+}
+
+.tInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.tMeta { font-size: 0.82rem; color: var(--text-muted); }
+.tPlayers { font-size: 0.85rem; color: var(--text-muted); white-space: nowrap; }

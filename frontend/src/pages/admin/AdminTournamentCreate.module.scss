@@ -1,0 +1,2 @@
+.form { display: flex; flex-direction: column; gap: 20px; h2 { font-size: 1.1rem; margin-bottom: 16px; } }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }

@@ -1,0 +1,4 @@
+.statsGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 24px; text-align: center; }
+.num { font-size: 2rem; font-weight: 700; color: var(--primary); }
+.label { font-size: 0.82rem; color: var(--text-muted); margin-top: 4px; }
+.links { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; a { display: block; text-decoration: none; color: var(--text); font-weight: 600; font-size: 1rem; &:hover { border-color: var(--primary); text-decoration: none; } } }
